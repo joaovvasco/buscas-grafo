@@ -1,0 +1,5 @@
+{
+  "name": "buscas-grafo",
+  "owner": { "name": "joaovvasco" },
+  "plugins": [{ "name": "buscas-grafo", "source": "./" }]
+}

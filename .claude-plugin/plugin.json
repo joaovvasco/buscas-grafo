@@ -1,0 +1,6 @@
+{
+  "name": "buscas-grafo",
+  "version": "0.2.0",
+  "description": "Mostra, em grafo, o caminho que o Claude seguiu em cada prompt: arquivos do computador e páginas da web que ele buscou e abriu.",
+  "types": "./types/index.d.ts"
+}
